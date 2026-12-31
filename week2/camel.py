@@ -1,16 +1,17 @@
 def main():
     camel = input("camelCase: ").strip()
-    print("snake_case: ", end="")
-    snake_case(camel)
+    print("snake_case: ", snake_case(camel))
 
 
 def snake_case(name):
-    for c in name:
-        if c.isupper():
-            print("_" + c.lower(), end="")
-        else:
-            print(c, end="")
-    print()
+	result = ""
+	for i in name:
+		if  i.isupper():
+			result +=  "_" + i.lower()
+		else:
+			result += i
+	return result
+
 
 
 main()
