@@ -29,7 +29,7 @@ def fourth_requirement(s):
         elif seen_digit:
             return False
     return True
-    
+        
 
 
 
